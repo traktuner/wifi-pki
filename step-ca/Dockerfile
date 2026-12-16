@@ -1,4 +1,4 @@
-FROM smallstep/step-ca:0.30.2@sha256:e9e8fa3262bf37b130962ffddbf6a64ac188f0bbb80959cf3ddc04c6bf294c3d
+FROM smallstep/step-ca:0.31.0@sha256:40a24695771024b747e556e82527c5a3e1a8064d5b0f88814a2b008d5f4b5d7b
 
 # Upstream applies cap_net_bind_service to step-ca. This stack listens on 9000,
 # and a file capability cannot be executed together with no-new-privileges and
